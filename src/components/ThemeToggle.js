@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 
 export default function ThemeToggle() {
-  const [mode, setMode] = useState("dark");
+  const [mode, setMode] = useState("light");
 
   const changeTheme = () => {
     if (mode === "light") {
